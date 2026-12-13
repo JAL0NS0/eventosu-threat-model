@@ -1,0 +1,137 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 2092 700' width='100%' font-family='Segoe UI, Arial, sans-serif'><rect width='2092' height='700' fill='white'/>
+<path d='M1166,82 V126 H386 V170' fill='none' stroke='#d62828' stroke-width='3'/>
+<path d='M386,232 V276 H146 V320' fill='none' stroke='#d62828' stroke-width='3'/>
+<path d='M146,382 V426 H86 V470' fill='none' stroke='#d62828' stroke-width='3'/>
+<path d='M146,382 V426 H206 V470' fill='none' stroke='#d62828' stroke-width='3'/>
+<path d='M94,438 Q146,424 198,438' fill='none' stroke='#333' stroke-width='1.6'/>
+<path d='M386,232 V276 H386 V320' fill='none' stroke='#8a98ad' stroke-width='1.4'/>
+<path d='M386,382 V426 H326 V470' fill='none' stroke='#8a98ad' stroke-width='1.4'/>
+<path d='M386,382 V426 H446 V470' fill='none' stroke='#8a98ad' stroke-width='1.4'/>
+<path d='M334,438 Q386,424 438,438' fill='none' stroke='#333' stroke-width='1.6'/>
+<path d='M386,232 V276 H626 V320' fill='none' stroke='#8a98ad' stroke-width='1.4'/>
+<path d='M626,382 V426 H566 V470' fill='none' stroke='#8a98ad' stroke-width='1.4'/>
+<path d='M626,382 V426 H686 V470' fill='none' stroke='#8a98ad' stroke-width='1.4'/>
+<path d='M574,438 Q626,424 678,438' fill='none' stroke='#333' stroke-width='1.6'/>
+<path d='M1166,82 V126 H1076 V170' fill='none' stroke='#8a98ad' stroke-width='1.4'/>
+<path d='M1076,232 V276 H926 V320' fill='none' stroke='#8a98ad' stroke-width='1.4'/>
+<path d='M926,382 V426 H806 V470' fill='none' stroke='#8a98ad' stroke-width='1.4'/>
+<path d='M926,382 V426 H926 V470' fill='none' stroke='#8a98ad' stroke-width='1.4'/>
+<path d='M926,382 V426 H1046 V470' fill='none' stroke='#8a98ad' stroke-width='1.4'/>
+<path d='M814,438 Q926,424 1038,438' fill='none' stroke='#333' stroke-width='1.6'/>
+<path d='M1076,232 V276 H1226 V320' fill='none' stroke='#8a98ad' stroke-width='1.4'/>
+<path d='M1226,382 V426 H1166 V470' fill='none' stroke='#8a98ad' stroke-width='1.4'/>
+<path d='M1226,382 V426 H1286 V470' fill='none' stroke='#8a98ad' stroke-width='1.4'/>
+<path d='M1174,438 Q1226,424 1278,438' fill='none' stroke='#333' stroke-width='1.6'/>
+<path d='M1166,82 V126 H1586 V170' fill='none' stroke='#8a98ad' stroke-width='1.4'/>
+<path d='M1586,232 V276 H1466 V320' fill='none' stroke='#8a98ad' stroke-width='1.4'/>
+<path d='M1466,382 V426 H1406 V470' fill='none' stroke='#8a98ad' stroke-width='1.4'/>
+<path d='M1466,382 V426 H1526 V470' fill='none' stroke='#8a98ad' stroke-width='1.4'/>
+<path d='M1414,438 Q1466,424 1518,438' fill='none' stroke='#333' stroke-width='1.6'/>
+<path d='M1586,232 V276 H1706 V320' fill='none' stroke='#8a98ad' stroke-width='1.4'/>
+<path d='M1706,382 V426 H1646 V470' fill='none' stroke='#8a98ad' stroke-width='1.4'/>
+<path d='M1706,382 V426 H1766 V470' fill='none' stroke='#8a98ad' stroke-width='1.4'/>
+<path d='M1654,438 Q1706,424 1758,438' fill='none' stroke='#333' stroke-width='1.6'/>
+<path d='M1166,82 V126 H1946 V170' fill='none' stroke='#8a98ad' stroke-width='1.4'/>
+<path d='M1946,232 V276 H1886 V320' fill='none' stroke='#8a98ad' stroke-width='1.4'/>
+<path d='M1946,232 V276 H2006 V320' fill='none' stroke='#8a98ad' stroke-width='1.4'/>
+<path d='M1894,288 Q1946,274 1998,288' fill='none' stroke='#333' stroke-width='1.6'/>
+<rect x='1110' y='20' width='112' height='62' rx='7' fill='#ffe3e3' stroke='#d62828' stroke-width='2.6'/>
+<text x='1166' y='35' font-size='10.5' fill='#0b1f3a' text-anchor='middle'><tspan x='1166' dy='0'>Entrar a un evento</tspan><tspan x='1166' dy='11'>sin pagar</tspan></text>
+<circle cx='1218' cy='20' r='11' fill='#1b5e20'/><text x='1218' y='24' font-size='11' font-weight='700' fill='white' text-anchor='middle'>O</text>
+<text x='1166' y='96' font-size='10' font-weight='700' fill='#d62828' text-anchor='middle'>costo 2</text>
+<rect x='330' y='170' width='112' height='62' rx='7' fill='#ffe3e3' stroke='#d62828' stroke-width='2.6'/>
+<text x='386' y='185' font-size='10.5' fill='#0b1f3a' text-anchor='middle'><tspan x='386' dy='0'>R1 · Obtener un QR</tspan><tspan x='386' dy='11'>válido sin pagar</tspan></text>
+<circle cx='438' cy='170' r='11' fill='#1b5e20'/><text x='438' y='174' font-size='11' font-weight='700' fill='white' text-anchor='middle'>O</text>
+<text x='386' y='246' font-size='10' font-weight='700' fill='#d62828' text-anchor='middle'>costo 2</text>
+<rect x='90' y='320' width='112' height='62' rx='7' fill='#ffe3e3' stroke='#d62828' stroke-width='2.6'/>
+<text x='146' y='335' font-size='10.5' fill='#0b1f3a' text-anchor='middle'><tspan x='146' dy='0'>R1a · Falsificar la</tspan><tspan x='146' dy='11'>confirmación de</tspan><tspan x='146' dy='11'>pago (T01)</tspan></text>
+<circle cx='198' cy='320' r='11' fill='#6a1b9a'/><text x='198' y='324' font-size='11' font-weight='700' fill='white' text-anchor='middle'>Y</text>
+<text x='146' y='396' font-size='10' font-weight='700' fill='#d62828' text-anchor='middle'>costo 2</text>
+<rect x='30' y='470' width='112' height='62' rx='7' fill='#ffe3e3' stroke='#d62828' stroke-width='2.6'/>
+<text x='86' y='485' font-size='10.5' fill='#0b1f3a' text-anchor='middle'><tspan x='86' dy='0'>Descubrir la URL</tspan><tspan x='86' dy='11'>del webhook</tspan></text>
+<text x='86' y='546' font-size='10' font-weight='700' fill='#d62828' text-anchor='middle'>costo 1</text>
+<rect x='150' y='470' width='112' height='62' rx='7' fill='#ffe3e3' stroke='#d62828' stroke-width='2.6'/>
+<text x='206' y='485' font-size='10.5' fill='#0b1f3a' text-anchor='middle'><tspan x='206' dy='0'>Enviar un POST</tspan><tspan x='206' dy='11'>falso con el ID de</tspan><tspan x='206' dy='11'>su inscripción</tspan></text>
+<text x='206' y='546' font-size='10' font-weight='700' fill='#d62828' text-anchor='middle'>costo 1</text>
+<rect x='330' y='320' width='112' height='62' rx='7' fill='#eef3fb' stroke='#1f3a5f' stroke-width='1.2'/>
+<text x='386' y='335' font-size='10.5' fill='#0b1f3a' text-anchor='middle'><tspan x='386' dy='0'>R1b · Fabricar un</tspan><tspan x='386' dy='11'>QR (T02)</tspan></text>
+<circle cx='438' cy='320' r='11' fill='#6a1b9a'/><text x='438' y='324' font-size='11' font-weight='700' fill='white' text-anchor='middle'>Y</text>
+<text x='386' y='396' font-size='10' font-weight='700' fill='#555' text-anchor='middle'>costo 4</text>
+<rect x='270' y='470' width='112' height='62' rx='7' fill='#fff' stroke='#1f3a5f' stroke-width='1.2'/>
+<text x='326' y='485' font-size='10.5' fill='#0b1f3a' text-anchor='middle'><tspan x='326' dy='0'>Inscribirse y</tspan><tspan x='326' dy='11'>decodificar su</tspan><tspan x='326' dy='11'>propio QR</tspan></text>
+<text x='326' y='546' font-size='10' font-weight='700' fill='#555' text-anchor='middle'>costo 2</text>
+<rect x='390' y='470' width='112' height='62' rx='7' fill='#fff' stroke='#1f3a5f' stroke-width='1.2'/>
+<text x='446' y='485' font-size='10.5' fill='#0b1f3a' text-anchor='middle'><tspan x='446' dy='0'>Deducir el patrón y</tspan><tspan x='446' dy='11'>generar QR de otra</tspan><tspan x='446' dy='11'>inscripción pagada</tspan></text>
+<text x='446' y='546' font-size='10' font-weight='700' fill='#555' text-anchor='middle'>costo 2</text>
+<rect x='570' y='320' width='112' height='62' rx='7' fill='#eef3fb' stroke='#1f3a5f' stroke-width='1.2'/>
+<text x='626' y='335' font-size='10.5' fill='#0b1f3a' text-anchor='middle'><tspan x='626' dy='0'>R1c · Pagar menos</tspan><tspan x='626' dy='11'>de lo debido (T07,</tspan><tspan x='626' dy='11'>T08)</tspan></text>
+<circle cx='678' cy='320' r='11' fill='#6a1b9a'/><text x='678' y='324' font-size='11' font-weight='700' fill='white' text-anchor='middle'>Y</text>
+<text x='626' y='396' font-size='10' font-weight='700' fill='#555' text-anchor='middle'>costo 4</text>
+<rect x='510' y='470' width='112' height='62' rx='7' fill='#fff' stroke='#1f3a5f' stroke-width='1.2'/>
+<text x='566' y='485' font-size='10.5' fill='#0b1f3a' text-anchor='middle'><tspan x='566' dy='0'>Capturar un webhook</tspan><tspan x='566' dy='11'>legítimo de un pago</tspan><tspan x='566' dy='11'>barato</tspan></text>
+<text x='566' y='546' font-size='10' font-weight='700' fill='#555' text-anchor='middle'>costo 2</text>
+<rect x='630' y='470' width='112' height='62' rx='7' fill='#fff' stroke='#1f3a5f' stroke-width='1.2'/>
+<text x='686' y='485' font-size='10.5' fill='#0b1f3a' text-anchor='middle'><tspan x='686' dy='0'>Reenviarlo contra</tspan><tspan x='686' dy='11'>una inscripción</tspan><tspan x='686' dy='11'>cara</tspan></text>
+<text x='686' y='546' font-size='10' font-weight='700' fill='#555' text-anchor='middle'>costo 2</text>
+<rect x='1020' y='170' width='112' height='62' rx='7' fill='#eef3fb' stroke='#1f3a5f' stroke-width='1.2'/>
+<text x='1076' y='185' font-size='10.5' fill='#0b1f3a' text-anchor='middle'><tspan x='1076' dy='0'>R2 · Robar el QR de</tspan><tspan x='1076' dy='11'>otro asistente</tspan></text>
+<circle cx='1128' cy='170' r='11' fill='#1b5e20'/><text x='1128' y='174' font-size='11' font-weight='700' fill='white' text-anchor='middle'>O</text>
+<text x='1076' y='246' font-size='10' font-weight='700' fill='#555' text-anchor='middle'>costo 3</text>
+<rect x='870' y='320' width='112' height='62' rx='7' fill='#eef3fb' stroke='#1f3a5f' stroke-width='1.2'/>
+<text x='926' y='335' font-size='10.5' fill='#0b1f3a' text-anchor='middle'><tspan x='926' dy='0'>R2a · Abusar de</tspan><tspan x='926' dy='11'>IDOR (T16)</tspan></text>
+<circle cx='978' cy='320' r='11' fill='#6a1b9a'/><text x='978' y='324' font-size='11' font-weight='700' fill='white' text-anchor='middle'>Y</text>
+<text x='926' y='396' font-size='10' font-weight='700' fill='#555' text-anchor='middle'>costo 3</text>
+<rect x='750' y='470' width='112' height='62' rx='7' fill='#fff' stroke='#1f3a5f' stroke-width='1.2'/>
+<text x='806' y='485' font-size='10.5' fill='#0b1f3a' text-anchor='middle'><tspan x='806' dy='0'>Crear una cuenta</tspan><tspan x='806' dy='11'>gratuita</tspan></text>
+<text x='806' y='546' font-size='10' font-weight='700' fill='#555' text-anchor='middle'>costo 1</text>
+<rect x='870' y='470' width='112' height='62' rx='7' fill='#fff' stroke='#1f3a5f' stroke-width='1.2'/>
+<text x='926' y='485' font-size='10.5' fill='#0b1f3a' text-anchor='middle'><tspan x='926' dy='0'>Enumerar IDs de</tspan><tspan x='926' dy='11'>entradas</tspan></text>
+<text x='926' y='546' font-size='10' font-weight='700' fill='#555' text-anchor='middle'>costo 1</text>
+<rect x='990' y='470' width='112' height='62' rx='7' fill='#fff' stroke='#1f3a5f' stroke-width='1.2'/>
+<text x='1046' y='485' font-size='10.5' fill='#0b1f3a' text-anchor='middle'><tspan x='1046' dy='0'>Entrar antes que el</tspan><tspan x='1046' dy='11'>dueño</tspan></text>
+<text x='1046' y='546' font-size='10' font-weight='700' fill='#555' text-anchor='middle'>costo 1</text>
+<rect x='1170' y='320' width='112' height='62' rx='7' fill='#eef3fb' stroke='#1f3a5f' stroke-width='1.2'/>
+<text x='1226' y='335' font-size='10.5' fill='#0b1f3a' text-anchor='middle'><tspan x='1226' dy='0'>R2b · Robar el JWT</tspan><tspan x='1226' dy='11'>por XSS (T17)</tspan></text>
+<circle cx='1278' cy='320' r='11' fill='#6a1b9a'/><text x='1278' y='324' font-size='11' font-weight='700' fill='white' text-anchor='middle'>Y</text>
+<text x='1226' y='396' font-size='10' font-weight='700' fill='#555' text-anchor='middle'>costo 5</text>
+<rect x='1110' y='470' width='112' height='62' rx='7' fill='#fff' stroke='#1f3a5f' stroke-width='1.2'/>
+<text x='1166' y='485' font-size='10.5' fill='#0b1f3a' text-anchor='middle'><tspan x='1166' dy='0'>Encontrar un XSS o</tspan><tspan x='1166' dy='11'>dependencia</tspan><tspan x='1166' dy='11'>vulnerable</tspan></text>
+<text x='1166' y='546' font-size='10' font-weight='700' fill='#555' text-anchor='middle'>costo 3</text>
+<rect x='1230' y='470' width='112' height='62' rx='7' fill='#fff' stroke='#1f3a5f' stroke-width='1.2'/>
+<text x='1286' y='485' font-size='10.5' fill='#0b1f3a' text-anchor='middle'><tspan x='1286' dy='0'>Lograr que la</tspan><tspan x='1286' dy='11'>víctima abra el</tspan><tspan x='1286' dy='11'>enlace</tspan></text>
+<text x='1286' y='546' font-size='10' font-weight='700' fill='#555' text-anchor='middle'>costo 2</text>
+<rect x='1530' y='170' width='112' height='62' rx='7' fill='#eef3fb' stroke='#1f3a5f' stroke-width='1.2'/>
+<text x='1586' y='185' font-size='10.5' fill='#0b1f3a' text-anchor='middle'><tspan x='1586' dy='0'>R3 · Evadir la</tspan><tspan x='1586' dy='11'>validación en</tspan><tspan x='1586' dy='11'>puerta</tspan></text>
+<circle cx='1638' cy='170' r='11' fill='#1b5e20'/><text x='1638' y='174' font-size='11' font-weight='700' fill='white' text-anchor='middle'>O</text>
+<text x='1586' y='246' font-size='10' font-weight='700' fill='#555' text-anchor='middle'>costo 4</text>
+<rect x='1410' y='320' width='112' height='62' rx='7' fill='#eef3fb' stroke='#1f3a5f' stroke-width='1.2'/>
+<text x='1466' y='335' font-size='10.5' fill='#0b1f3a' text-anchor='middle'><tspan x='1466' dy='0'>R3a · Replay del QR</tspan><tspan x='1466' dy='11'>en modo</tspan><tspan x='1466' dy='11'>contingencia (T21)</tspan></text>
+<circle cx='1518' cy='320' r='11' fill='#6a1b9a'/><text x='1518' y='324' font-size='11' font-weight='700' fill='white' text-anchor='middle'>Y</text>
+<text x='1466' y='396' font-size='10' font-weight='700' fill='#555' text-anchor='middle'>costo 4</text>
+<rect x='1350' y='470' width='112' height='62' rx='7' fill='#fff' stroke='#1f3a5f' stroke-width='1.2'/>
+<text x='1406' y='485' font-size='10.5' fill='#0b1f3a' text-anchor='middle'><tspan x='1406' dy='0'>Tener copia del QR</tspan><tspan x='1406' dy='11'>de un asistente</tspan></text>
+<text x='1406' y='546' font-size='10' font-weight='700' fill='#555' text-anchor='middle'>costo 2</text>
+<rect x='1470' y='470' width='112' height='62' rx='7' fill='#fff' stroke='#1f3a5f' stroke-width='1.2'/>
+<text x='1526' y='485' font-size='10.5' fill='#0b1f3a' text-anchor='middle'><tspan x='1526' dy='0'>Presentarlo en otra</tspan><tspan x='1526' dy='11'>puerta sin</tspan><tspan x='1526' dy='11'>sincronizar</tspan></text>
+<text x='1526' y='546' font-size='10' font-weight='700' fill='#555' text-anchor='middle'>costo 2</text>
+<rect x='1650' y='320' width='112' height='62' rx='7' fill='#eef3fb' stroke='#1f3a5f' stroke-width='1.2'/>
+<text x='1706' y='335' font-size='10.5' fill='#0b1f3a' text-anchor='middle'><tspan x='1706' dy='0'>R3b · Suplantar la</tspan><tspan x='1706' dy='11'>app de puerta (T03)</tspan></text>
+<circle cx='1758' cy='320' r='11' fill='#6a1b9a'/><text x='1758' y='324' font-size='11' font-weight='700' fill='white' text-anchor='middle'>Y</text>
+<text x='1706' y='396' font-size='10' font-weight='700' fill='#555' text-anchor='middle'>costo 5</text>
+<rect x='1590' y='470' width='112' height='62' rx='7' fill='#fff' stroke='#1f3a5f' stroke-width='1.2'/>
+<text x='1646' y='485' font-size='10.5' fill='#0b1f3a' text-anchor='middle'><tspan x='1646' dy='0'>Extraer el endpoint</tspan><tspan x='1646' dy='11'>de la app</tspan></text>
+<text x='1646' y='546' font-size='10' font-weight='700' fill='#555' text-anchor='middle'>costo 3</text>
+<rect x='1710' y='470' width='112' height='62' rx='7' fill='#fff' stroke='#1f3a5f' stroke-width='1.2'/>
+<text x='1766' y='485' font-size='10.5' fill='#0b1f3a' text-anchor='middle'><tspan x='1766' dy='0'>Obtener un token de</tspan><tspan x='1766' dy='11'>rol &#x27;puerta&#x27;</tspan></text>
+<text x='1766' y='546' font-size='10' font-weight='700' fill='#555' text-anchor='middle'>costo 2</text>
+<rect x='1890' y='170' width='112' height='62' rx='7' fill='#eef3fb' stroke='#1f3a5f' stroke-width='1.2'/>
+<text x='1946' y='185' font-size='10.5' fill='#0b1f3a' text-anchor='middle'><tspan x='1946' dy='0'>R4 · Obtener</tspan><tspan x='1946' dy='11'>privilegios de</tspan><tspan x='1946' dy='11'>administrador</tspan></text>
+<circle cx='1998' cy='170' r='11' fill='#6a1b9a'/><text x='1998' y='174' font-size='11' font-weight='700' fill='white' text-anchor='middle'>Y</text>
+<text x='1946' y='246' font-size='10' font-weight='700' fill='#555' text-anchor='middle'>costo 4</text>
+<rect x='1830' y='320' width='112' height='62' rx='7' fill='#fff' stroke='#1f3a5f' stroke-width='1.2'/>
+<text x='1886' y='335' font-size='10.5' fill='#0b1f3a' text-anchor='middle'><tspan x='1886' dy='0'>Forjar un JWT con</tspan><tspan x='1886' dy='11'>rol admin (T23)</tspan></text>
+<text x='1886' y='396' font-size='10' font-weight='700' fill='#555' text-anchor='middle'>costo 3</text>
+<rect x='1950' y='320' width='112' height='62' rx='7' fill='#fff' stroke='#1f3a5f' stroke-width='1.2'/>
+<text x='2006' y='335' font-size='10.5' fill='#0b1f3a' text-anchor='middle'><tspan x='2006' dy='0'>Crear una</tspan><tspan x='2006' dy='11'>inscripción de</tspan><tspan x='2006' dy='11'>cortesía en /admin</tspan></text>
+<text x='2006' y='396' font-size='10' font-weight='700' fill='#555' text-anchor='middle'>costo 1</text>
+</svg>

@@ -1,0 +1,102 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1500 830' width='100%' font-family='Segoe UI, Arial, sans-serif'>
+<defs><marker id='ar' markerWidth='10' markerHeight='8' refX='9' refY='4' orient='auto'><path d='M0,0 L10,4 L0,8 z' fill='#1f3a5f'/></marker></defs>
+<rect width='1500' height='830' fill='white'/>
+<rect x='10' y='8' width='480' height='735' fill='#fff7f7' stroke='#c0392b' stroke-width='2' stroke-dasharray='9 6' rx='10'/>
+<text x='20' y='25' font-size='12' font-weight='700' fill='#c0392b'>B1 · Internet / dispositivos del usuario</text>
+<rect x='570' y='8' width='300' height='735' fill='#fff7f7' stroke='#c0392b' stroke-width='2' stroke-dasharray='9 6' rx='10'/>
+<text x='580' y='25' font-size='12' font-weight='700' fill='#c0392b'>B2 · Nube EventosU: capa de aplicación</text>
+<rect x='980' y='105' width='230' height='590' fill='#fff7f7' stroke='#c0392b' stroke-width='2' stroke-dasharray='9 6' rx='10'/>
+<text x='990' y='122' font-size='12' font-weight='700' fill='#c0392b'>B3 · Nube EventosU: capa de datos</text>
+<rect x='1260' y='8' width='230' height='520' fill='#fff7f7' stroke='#c0392b' stroke-width='2' stroke-dasharray='9 6' rx='10'/>
+<text x='1270' y='25' font-size='12' font-weight='700' fill='#c0392b'>B4 · Terceros (externos)</text>
+<polyline points='620,80 460,105' fill='none' stroke='#1f3a5f' stroke-width='1.6' marker-end='url(#ar)'/>
+<rect x='472' y='84' width='137' height='16' fill='white' fill-opacity='0.88' rx='3'/>
+<text x='540' y='96' font-size='10' fill='#1f3a5f' text-anchor='middle'><tspan x='540' dy='0'>F1 Bundle React (HTTPS)</tspan></text>
+<polyline points='200,75 290,95' fill='none' stroke='#1f3a5f' stroke-width='1.6' marker-end='url(#ar)'/>
+<rect x='165' y='71' width='159' height='28' fill='white' fill-opacity='0.88' rx='3'/>
+<text x='245' y='82' font-size='10' fill='#1f3a5f' text-anchor='middle'><tspan x='245' dy='0'>F2 Navegación e inscripción</tspan><tspan x='245' dy='12'>(HTTPS)</tspan></text>
+<polyline points='200,175 290,125' fill='none' stroke='#1f3a5f' stroke-width='1.6' marker-end='url(#ar)'/>
+<rect x='157' y='136' width='176' height='28' fill='white' fill-opacity='0.88' rx='3'/>
+<text x='245' y='147' font-size='10' fill='#1f3a5f' text-anchor='middle'><tspan x='245' dy='0'>F3 Subida de afiche y exportar</tspan><tspan x='245' dy='12'>CSV (HTTPS)</tspan></text>
+<polyline points='200,325 290,335' fill='none' stroke='#1f3a5f' stroke-width='1.6' marker-end='url(#ar)'/>
+<rect x='174' y='316' width='142' height='28' fill='white' fill-opacity='0.88' rx='3'/>
+<text x='245' y='327' font-size='10' fill='#1f3a5f' text-anchor='middle'><tspan x='245' dy='0'>F4 Gestión de usuarios y</tspan><tspan x='245' dy='12'>reportes (HTTPS)</tspan></text>
+<polyline points='460,130 640,350' fill='none' stroke='#1f3a5f' stroke-width='1.6' marker-end='url(#ar)'/>
+<rect x='465' y='220' width='170' height='40' fill='white' fill-opacity='0.88' rx='3'/>
+<text x='550' y='231' font-size='10' fill='#1f3a5f' text-anchor='middle'><tspan x='550' dy='0'>F5 Registro, login,</tspan><tspan x='550' dy='12'>inscripción y gestión (HTTPS,</tspan><tspan x='550' dy='12'>JSON + JWT)</tspan></text>
+<polyline points='460,345 640,385' fill='none' stroke='#1f3a5f' stroke-width='1.6' marker-end='url(#ar)'/>
+<rect x='482' y='351' width='137' height='28' fill='white' fill-opacity='0.88' rx='3'/>
+<text x='550' y='362' font-size='10' fill='#1f3a5f' text-anchor='middle'><tspan x='550' dy='0'>F6 Operaciones de admin</tspan><tspan x='550' dy='12'>(HTTPS, JSON + JWT)</tspan></text>
+<polyline points='375,60 375,28 1375,28 1375,40' fill='none' stroke='#1f3a5f' stroke-width='1.6' marker-end='url(#ar)'/>
+<rect x='790' y='14' width='170' height='28' fill='white' fill-opacity='0.88' rx='3'/>
+<text x='875' y='25' font-size='10' fill='#1f3a5f' text-anchor='middle'><tspan x='875' dy='0'>F7 Redirección de login OAuth</tspan><tspan x='875' dy='12'>2.0 / OIDC (HTTPS)</tspan></text>
+<polyline points='1290,85 1245,85 930,85 930,338 810,338' fill='none' stroke='#1f3a5f' stroke-width='1.6' marker-end='url(#ar)'/>
+<rect x='1008' y='71' width='159' height='28' fill='white' fill-opacity='0.88' rx='3'/>
+<text x='1088' y='82' font-size='10' fill='#1f3a5f' text-anchor='middle'><tspan x='1088' dy='0'>F8 Código de autorización e</tspan><tspan x='1088' dy='12'>id_token (HTTPS, callback)</tspan></text>
+<polyline points='810,352 1010,185' fill='none' stroke='#1f3a5f' stroke-width='1.6' marker-end='url(#ar)'/>
+<rect x='830' y='260' width='159' height='16' fill='white' fill-opacity='0.88' rx='3'/>
+<text x='910' y='272' font-size='10' fill='#1f3a5f' text-anchor='middle'><tspan x='910' dy='0'>F9 Consultas SQL (TLS, SQL)</tspan></text>
+<polyline points='810,432 1010,595' fill='none' stroke='#1f3a5f' stroke-width='1.6' marker-end='url(#ar)'/>
+<rect x='833' y='500' width='154' height='28' fill='white' fill-opacity='0.88' rx='3'/>
+<text x='910' y='510' font-size='10' fill='#1f3a5f' text-anchor='middle'><tspan x='910' dy='0'>F10 Afiche y CSV exportado</tspan><tspan x='910' dy='12'>(HTTPS, API de objetos)</tspan></text>
+<polyline points='1095,630 1095,790 240,790 240,215 200,215' fill='none' stroke='#1f3a5f' stroke-width='1.6' marker-end='url(#ar)'/>
+<rect x='588' y='776' width='159' height='28' fill='white' fill-opacity='0.88' rx='3'/>
+<text x='668' y='787' font-size='10' fill='#1f3a5f' text-anchor='middle'><tspan x='668' dy='0'>F11 Descarga de CSV con URL</tspan><tspan x='668' dy='12'>prefirmada (HTTPS)</tspan></text>
+<polyline points='810,372 1290,270' fill='none' stroke='#1f3a5f' stroke-width='1.6' marker-end='url(#ar)'/>
+<rect x='979' y='307' width='142' height='28' fill='white' fill-opacity='0.88' rx='3'/>
+<text x='1050' y='318' font-size='10' fill='#1f3a5f' text-anchor='middle'><tspan x='1050' dy='0'>F12 Crear sesión de pago</tspan><tspan x='1050' dy='12'>(HTTPS, JSON)</tspan></text>
+<polyline points='1290,305 810,392' fill='none' stroke='#1f3a5f' stroke-width='1.6' marker-end='url(#ar)'/>
+<rect x='970' y='334' width='159' height='28' fill='white' fill-opacity='0.88' rx='3'/>
+<text x='1050' y='346' font-size='10' fill='#1f3a5f' text-anchor='middle'><tspan x='1050' dy='0'>F13 Webhook de pago (HTTPS,</tspan><tspan x='1050' dy='12'>JSON)</tspan></text>
+<polyline points='810,412 1290,450' fill='none' stroke='#1f3a5f' stroke-width='1.6' marker-end='url(#ar)'/>
+<rect x='968' y='411' width='165' height='40' fill='white' fill-opacity='0.88' rx='3'/>
+<text x='1050' y='422' font-size='10' fill='#1f3a5f' text-anchor='middle'><tspan x='1050' dy='0'>F14 Envío de QR y</tspan><tspan x='1050' dy='12'>restablecimiento (HTTPS, API</tspan><tspan x='1050' dy='12'>de correo)</tspan></text>
+<polyline points='200,675 290,665' fill='none' stroke='#1f3a5f' stroke-width='1.6' marker-end='url(#ar)'/>
+<rect x='171' y='656' width='148' height='28' fill='white' fill-opacity='0.88' rx='3'/>
+<text x='245' y='667' font-size='10' fill='#1f3a5f' text-anchor='middle'><tspan x='245' dy='0'>F15 Escaneo del código QR</tspan><tspan x='245' dy='12'>(cámara)</tspan></text>
+<polyline points='460,665 640,420' fill='none' stroke='#1f3a5f' stroke-width='1.6' marker-end='url(#ar)'/>
+<rect x='462' y='528' width='176' height='28' fill='white' fill-opacity='0.88' rx='3'/>
+<text x='550' y='540' font-size='10' fill='#1f3a5f' text-anchor='middle'><tspan x='550' dy='0'>F16 Validar QR: &#x27;válido&#x27; / &#x27;ya</tspan><tspan x='550' dy='12'>usado&#x27; (HTTPS, JSON)</tspan></text>
+<rect x='30' y='40' width='170' height='70' fill='#eef3fb' stroke='#1f3a5f' stroke-width='2'/>
+<text x='115' y='72' font-size='12' font-weight='600' fill='#0b1f3a' text-anchor='middle'><tspan x='115' dy='0'>Visitante / Estudiante /</tspan><tspan x='115' dy='14'>Público</tspan></text>
+<text x='34' y='36' font-size='10' fill='#555'>A1</text>
+<rect x='30' y='160' width='170' height='70' fill='#eef3fb' stroke='#1f3a5f' stroke-width='2'/>
+<text x='115' y='199' font-size='12' font-weight='600' fill='#0b1f3a' text-anchor='middle'><tspan x='115' dy='0'>Organizador</tspan></text>
+<text x='34' y='156' font-size='10' fill='#555'>A2</text>
+<rect x='30' y='290' width='170' height='70' fill='#eef3fb' stroke='#1f3a5f' stroke-width='2'/>
+<text x='115' y='329' font-size='12' font-weight='600' fill='#0b1f3a' text-anchor='middle'><tspan x='115' dy='0'>Administrador</tspan></text>
+<text x='34' y='286' font-size='10' fill='#555'>A3</text>
+<rect x='30' y='640' width='170' height='70' fill='#eef3fb' stroke='#1f3a5f' stroke-width='2'/>
+<text x='115' y='679' font-size='12' font-weight='600' fill='#0b1f3a' text-anchor='middle'><tspan x='115' dy='0'>Personal de Puerta</tspan></text>
+<text x='34' y='636' font-size='10' fill='#555'>A4</text>
+<ellipse cx='375' cy='105' rx='85' ry='45' fill='#e8f5e9' stroke='#1b5e20' stroke-width='2'/>
+<text x='375' y='102' font-size='12' font-weight='600' fill='#0b1f3a' text-anchor='middle'><tspan x='375' dy='0'>Sitio web React (SPA</tspan><tspan x='375' dy='14'>en el navegador)</tspan></text>
+<text x='294' y='56' font-size='10' fill='#555'>P1</text>
+<ellipse cx='375' cy='335' rx='85' ry='45' fill='#e8f5e9' stroke='#1b5e20' stroke-width='2'/>
+<text x='375' y='325' font-size='12' font-weight='600' fill='#0b1f3a' text-anchor='middle'><tspan x='375' dy='0'>Panel de</tspan><tspan x='375' dy='14'>administración</tspan><tspan x='375' dy='14'>(/admin)</tspan></text>
+<text x='294' y='286' font-size='10' fill='#555'>P4</text>
+<ellipse cx='375' cy='665' rx='85' ry='45' fill='#e8f5e9' stroke='#1b5e20' stroke-width='2'/>
+<text x='375' y='669' font-size='12' font-weight='600' fill='#0b1f3a' text-anchor='middle'><tspan x='375' dy='0'>App de Puerta (móvil)</tspan></text>
+<text x='294' y='616' font-size='10' fill='#555'>P3</text>
+<ellipse cx='705' cy='80' rx='85' ry='40' fill='#e8f5e9' stroke='#1b5e20' stroke-width='2'/>
+<text x='705' y='77' font-size='12' font-weight='600' fill='#0b1f3a' text-anchor='middle'><tspan x='705' dy='0'>CDN (archivos</tspan><tspan x='705' dy='14'>estáticos React)</tspan></text>
+<text x='624' y='36' font-size='10' fill='#555'>P0</text>
+<ellipse cx='725' cy='385' rx='85' ry='55' fill='#e8f5e9' stroke='#1b5e20' stroke-width='2'/>
+<text x='725' y='375' font-size='12' font-weight='600' fill='#0b1f3a' text-anchor='middle'><tspan x='725' dy='0'>API Node.js</tspan><tspan x='725' dy='14'>(contenedor en la</tspan><tspan x='725' dy='14'>nube)</tspan></text>
+<text x='644' y='326' font-size='10' fill='#555'>P2</text>
+<path d='M1010,140 H1180 M1010,210 H1180' stroke='#6a1b9a' stroke-width='2.4'/><rect x='1010' y='140' width='170' height='70' fill='#f3e5f5' stroke='none' opacity='0.7'/>
+<text x='1095' y='165' font-size='12' font-weight='600' fill='#0b1f3a' text-anchor='middle'><tspan x='1095' dy='0'>PostgreSQL (usuarios,</tspan><tspan x='1095' dy='14'>eventos, inscripciones,</tspan><tspan x='1095' dy='14'>pagos)</tspan></text>
+<text x='1014' y='136' font-size='10' fill='#555'>S1</text>
+<path d='M1010,560 H1180 M1010,630 H1180' stroke='#6a1b9a' stroke-width='2.4'/><rect x='1010' y='560' width='170' height='70' fill='#f3e5f5' stroke='none' opacity='0.7'/>
+<text x='1095' y='592' font-size='12' font-weight='600' fill='#0b1f3a' text-anchor='middle'><tspan x='1095' dy='0'>Bucket de objetos</tspan><tspan x='1095' dy='14'>(afiches y CSV)</tspan></text>
+<text x='1014' y='556' font-size='10' fill='#555'>S2</text>
+<rect x='1290' y='40' width='170' height='70' fill='#eef3fb' stroke='#1f3a5f' stroke-width='2'/>
+<text x='1375' y='72' font-size='12' font-weight='600' fill='#0b1f3a' text-anchor='middle'><tspan x='1375' dy='0'>Microsoft Entra ID</tspan><tspan x='1375' dy='14'>(OAuth 2.0)</tspan></text>
+<text x='1294' y='36' font-size='10' fill='#555'>E5</text>
+<rect x='1290' y='250' width='170' height='70' fill='#eef3fb' stroke='#1f3a5f' stroke-width='2'/>
+<text x='1375' y='289' font-size='12' font-weight='600' fill='#0b1f3a' text-anchor='middle'><tspan x='1375' dy='0'>Pasarela de pagos</tspan></text>
+<text x='1294' y='246' font-size='10' fill='#555'>E6</text>
+<rect x='1290' y='420' width='170' height='70' fill='#eef3fb' stroke='#1f3a5f' stroke-width='2'/>
+<text x='1375' y='459' font-size='12' font-weight='600' fill='#0b1f3a' text-anchor='middle'><tspan x='1375' dy='0'>Servicio de correo</tspan></text>
+<text x='1294' y='416' font-size='10' fill='#555'>E7</text>
+</svg>
